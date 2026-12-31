@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fraud Detection</title>
+<style>:root{color-scheme:light dark}body{font:15px system-ui,sans-serif;max-width:640px;margin:24px auto;padding:0 16px}
+textarea{width:100%;height:230px;font-family:monospace}button{padding:8px 16px}pre{border:1px solid #8886;border-radius:8px;padding:10px;white-space:pre-wrap}</style>
+<h1>Transaction Fraud Scoring</h1><p>Trained on synthetic data. Edit the transaction and score it.</p>
+<textarea id="t">{
+  "amount": 45000, "hour": 2, "distance_km": 300,
+  "txns_last_24h": 9, "account_age_days": 30,
+  "is_new_device": 1, "is_international": 1,
+  "channel": "CARD", "merchant_category": "electronics"
+}</textarea><p><button id="go">Score</button></p><pre id="o">Result appears here.</pre>
+<script>
+document.getElementById("go").onclick=async()=>{
+  const o=document.getElementById("o");
+  try{const body=JSON.stringify(JSON.parse(document.getElementById("t").value));
+    const r=await fetch("/predict",{method:"POST",headers:{"Content-Type":"application/json"},body});
+    o.textContent=JSON.stringify(await r.json(),null,2)}catch(e){o.textContent="Invalid JSON"}
+};
+</script></html>

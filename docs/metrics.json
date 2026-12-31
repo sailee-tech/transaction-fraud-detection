@@ -1,0 +1,53 @@
+{
+  "model": "gradient_boosting",
+  "threshold": 0.025,
+  "cv_pr_auc": {
+    "logistic": {
+      "mean": 0.213,
+      "std": 0.0408
+    },
+    "logistic_smote": {
+      "mean": 0.2052,
+      "std": 0.0352
+    },
+    "random_forest": {
+      "mean": 0.2479,
+      "std": 0.0154
+    },
+    "random_forest_smote": {
+      "mean": 0.2446,
+      "std": 0.0354
+    },
+    "gradient_boosting": {
+      "mean": 0.2811,
+      "std": 0.0375
+    },
+    "gradient_boosting_smote": {
+      "mean": 0.2438,
+      "std": 0.0251
+    }
+  },
+  "test": {
+    "rows": 12000,
+    "fraud_cases": 204,
+    "pr_auc": 0.2681,
+    "pr_auc_95ci": [
+      0.2152,
+      0.329
+    ],
+    "roc_auc": 0.876,
+    "brier": 0.01427,
+    "precision": 0.118,
+    "recall": 0.6471,
+    "confusion_matrix": [
+      [
+        10809,
+        987
+      ],
+      [
+        72,
+        132
+      ]
+    ]
+  }
+}

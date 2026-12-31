@@ -1,0 +1,12 @@
+Run on 31 December 2026, Python 3.12
+
+$ pytest -v
+tests/test_advanced.py::test_drift_detects_a_shift PASSED                [ 16%]
+tests/test_advanced.py::test_reasons_batch_and_drift_endpoints PASSED    [ 33%]
+tests/test_advanced.py::test_real_data_loader_on_a_tiny_fake_file PASSED [ 50%]
+tests/test_fraud.py::test_data_is_imbalanced_and_reproducible PASSED     [ 66%]
+tests/test_fraud.py::test_model_beats_random_ranking PASSED              [ 83%]
+tests/test_fraud.py::test_api PASSED                                     [100%]
+============================== 6 passed in 16.06s ==============================
+
+Not run: Docker build, GitHub Actions, real LLM or public dataset.

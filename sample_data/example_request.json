@@ -1,0 +1,11 @@
+{
+  "amount": 1505.36,
+  "hour": 1,
+  "distance_km": 3.8,
+  "txns_last_24h": 4,
+  "account_age_days": 2392,
+  "is_new_device": 1,
+  "is_international": 0,
+  "channel": "NETBANKING",
+  "merchant_category": "electronics"
+}
